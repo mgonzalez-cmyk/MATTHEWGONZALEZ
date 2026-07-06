@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contenido - GONZALEZ LEON</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo-box">
+      <img src="logo-unein.png" alt="Logo de la institución">
+      <h1>Contenido del tema</h1>
+    </div>
+
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="#investigacion">Investigación</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#fuentes-contenido">Fuentes</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>El uso de baterias de litio y zinc-carbon</h2>
+      <p>
+        Aqui contestaremos las preguntas mas comunes sobre el tema de las baterias de litio y zinc-carbon, ademas de explicar la conexion entre la fisica y la quimica en este tema.
+      </p>
+      <button onclick="volverInicio()">Volver a la página principal</button>
+    </section>
+
+    <section id="investigacion">
+      <h2>Investigación del tema</h2>
+      <p>
+        Las baterias de litio son las mejores y mas usadas en la actualidad, ya que son mas duraderas y eficientes que las baterias de zinc-carbon. Esto se debe a que las baterias de litio tienen una mayor densidad de energía, lo que significa que pueden almacenar más energía en un tamaño más pequeño. Ademas, las baterias de litio tienen una vida util mas larga y son capaces de soportar mas ciclos de carga y descarga sin perder capacidad. Además de su capacidad de almacenamiento, las baterías de litio ofrecen una vida útil sumamente superior gracias a su naturaleza química secundaria o recargable. Una batería de zinc-carbón es un dispositivo primario, lo que significa que una vez agotada su carga inicial a través de reacciones químicas irreversibles, se convierte en un residuo que debe ser desechado.
+      </p>
+
+      <div class="science-image">
+        <h3>Imagen del tema</h3>
+        <img src="proceso.png" class="image-20" alt="Imagen relacionada con el tema seleccionado">
+        <p><strong>Punto adicional:</strong> esta imagen está centrada y configurada al 00% del ancho.</p>
+      </div>
+    </section>
+
+    <section id="preguntas">
+      <h2>Preguntas generales del contenido</h2>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Pregunta 1</h3>
+          <p><strong>¿Qué es el tema seleccionado y cuáles son sus características principales?</strong></p>
+          <button onclick="mostrarRespuesta('respuesta1')">Mostrar respuesta</button>
+          <div id="respuesta1" class="answer">
+            Las baterias de litio son las mejores y mas usadas en la actualidad, sus características principales son que son mas duraderas y eficientes que las baterias de zinc-carbon. 
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Pregunta 2</h3>
+          <p><strong>¿Por qué es importante y en qué situaciones se aplica?</strong></p>
+          <button onclick="mostrarRespuesta('respuesta2')">Mostrar respuesta</button>
+          <div id="respuesta2" class="answer">
+            Es importante ya que conocer sobre que tipo de baterias usamos al dia a dia, se aplica en la vida cotidiana como en los celulares, computadoras, autos electricos y demas dispositivos que usamos a diario.
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Pregunta 3</h3>
+          <p><strong>¿Cómo se relaciona este tema con la Física y la Química?</strong></p>
+          <button onclick="mostrarRespuesta('respuesta3')">Mostrar respuesta</button>
+          <div id="respuesta3" class="answer">
+            Se relaciona con la fisica y la quimica ya que para que un vehiculo arranque se necesita energia electrica, y esta energia electrica se genera a partir de una reaccion quimica que ocurre dentro de la bateria, donde los electrones se mueven a traves de un circuito externo para alimentar el motor del vehiculo.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="fuentes-contenido">
+      <h2>Fuentes consultadas para contenido.html</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Tema consultado</th>
+            <th>Autor o institución</th>
+            <th>Fecha</th>
+            <th>Enlace</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Algo sobre el litio</td>
+            <td>Algo sobre el litio</td>
+            <td>13 de Enero del 2019</td>
+            <td><a href="https://fundacionbariloche.org.ar/wp-content/uploads/2024/07/Algosobreellitio.pdf" target="_blank">Ver fuente</a></td>
+          </tr>
+          <tr>
+            <td>Nanopartículas de óxido de zinc para
+la mejora de dispositivos de
+almacenamiento de energía</td>
+            <td>Alejandro Sanz Serrano</td>
+            <td>6 de octubre de 2016</td>
+            <td><a href="https://repositorio.upct.es/server/api/core/bitstreams/3332384a-0bf7-40ae-9a35-42cf07292d07/content?__goaway_challenge=meta-refresh&__goaway_id=a97be5b463dda54b1b07843d775871a6&__goaway_referer=https%3A%2F%2Fscholar.google.com%2F" target="_blank">Ver fuente</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Proyecto Interdisciplinario de Programación, Física y Química | Página de contenido Matthew tu papi ya lo hizo</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
